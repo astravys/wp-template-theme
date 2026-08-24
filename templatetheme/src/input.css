@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@source "../*.php";
+
+@theme {
+    --font-h: "Montserrat", sans-serif;
+    --font-p: "Inter", sans-serif;
+
+}
